@@ -1,0 +1,107 @@
+# `contact.html`
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - TechNova</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+
+        <div class="logo">TechNova</div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="product.html">Product</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+    </nav>
+
+    <!-- Contact Form -->
+    <section class="form-section">
+
+        <h1>Register / Contact Us</h1>
+
+        <form>
+
+            <label>Full Name</label>
+            <input type="text" required minlength="3">
+
+            <label>Email</label>
+            <input type="email" required>
+
+            <label>Phone Number</label>
+            <input type="tel" pattern="[0-9]{10}" required>
+
+            <label>Select Date</label>
+            <input type="date">
+
+            <label>Select Profession</label>
+            <select required>
+
+                <option value="">Choose Option</option>
+                <option>Student</option>
+                <option>Developer</option>
+                <option>Business Owner</option>
+
+            </select>
+
+            <label>Choose Plan</label>
+
+            <div class="radio-group">
+
+                <input type="radio" name="plan"> Basic
+                <input type="radio" name="plan"> Premium
+
+            </div>
+
+            <label>Services Interested In</label>
+
+            <div class="checkbox-group">
+
+                <input type="checkbox"> AI Tools
+                <input type="checkbox"> Analytics
+                <input type="checkbox"> Cloud Services
+
+            </div>
+
+            <label>Your Message</label>
+            <textarea rows="5"></textarea>
+
+            <div class="form-buttons">
+
+                <button type="submit">
+                    Submit
+                </button>
+
+                <button type="reset">
+                    Reset
+                </button>
+
+            </div>
+
+        </form>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>Email: support@technova.com</p>
+
+        <p>© 2026 TechNova</p>
+
+    </footer>
+
+</body>
+</html>
+```
